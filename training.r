@@ -1,2 +1,5 @@
 print("Archivo training")
-print("Entrenando modelos")
+
+
+
+print("Entrenando datos para xgboost")
